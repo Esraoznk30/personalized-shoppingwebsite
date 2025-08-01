@@ -1,0 +1,73 @@
+.favorite-remove {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #e0e0e0; /* Gri arka plan */
+    color: #333; /* Koyu gri çarpı */
+    border: none;
+    border-radius: 50%; /* Daire yapmak için */
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.favorite-remove:hover {
+    background: #d6d6d6; /* Üzerine gelince daha koyu gri */
+    transform: scale(1.1); /* Hafif büyütme efekti */
+}
+
+.favorite-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 150px;
+    padding: 10px;
+    position: relative;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.favorite-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.favorite-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.favorite-name {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.favorite-price {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.favorite-add-to-cart {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.favorite-add-to-cart:hover {
+    background: #0056b3;
+}

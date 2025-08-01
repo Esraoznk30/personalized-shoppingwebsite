@@ -1,0 +1,75 @@
+.admin-page-wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    background: #f0f0f0;
+  }
+  
+  .admin-products-container {
+    width: 400px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-right: 1px solid #ddd;
+    overflow-y: auto;
+  }
+  
+  .admin-product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .admin-product-form input,
+  .admin-product-form textarea,
+  .admin-product-form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  }
+  
+  .admin-product-form button {
+    padding: 10px;
+    background: linear-gradient(to right, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .product-list-container {
+    flex: 1;
+    padding: 60px;
+    overflow-y: auto;
+    background-color: #fff;
+  }
+  
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+  }
+  
+  .product-card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #fefefe;
+    text-align: center;
+  }
+  
+  .product-image {
+    display: block;
+    margin: 0 auto;          /* yatay ortalama */
+    max-height: 140px;
+    max-width: 100%;
+    object-fit: contain;
+  }
+  
+  
+  .details-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: white;
+    text-decoration: none;
+  }
+  

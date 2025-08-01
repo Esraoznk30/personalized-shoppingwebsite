@@ -1,0 +1,44 @@
+.admin-users-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 15px 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+  }
+  
+  .admin-users-container h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .admin-users-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .admin-users-list li {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .admin-users-list li:hover {
+    background-color: #e6f2ff;
+  }
+  
+  .admin-users-list li strong {
+    color: #0077cc;
+    margin-right: 6px;
+  }
+  
+  .admin-users-list li br {
+    margin-bottom: 6px;
+  }
+  

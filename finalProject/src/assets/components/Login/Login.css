@@ -1,0 +1,60 @@
+.login-wrapper {
+  margin-top: 60px;
+}
+
+.login-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-form h2 {
+  color: #343a40;
+}
+
+.login-form .form-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.login-form .form-control {
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-form .form-control:focus {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+.login-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.login-button:hover {
+  background: linear-gradient(135deg, #0056b3, #003d80);
+}
+
+.toggle-password-btn {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.alert {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
